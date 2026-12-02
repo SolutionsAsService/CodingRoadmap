@@ -78,7 +78,7 @@
         },
         {
           "name": "The landscape",
-          "note": "Before choosing a stack, see what the pieces are and how they connect: 205 technologies, 765 recorded relationships, each with its source.",
+          "note": "Before choosing a stack, see what the pieces are and how they connect: 267 technologies, 1,064 recorded relationships, each with its source.",
           "topics": [
             [
               "StackAtlas technology map",
@@ -202,6 +202,10 @@
             [
               "React Native",
               "https://reactnative.dev/docs/getting-started"
+            ],
+            [
+              "LearnDart: the Dart language, run for real",
+              "https://learndart.shadw.app"
             ]
           ]
         },
