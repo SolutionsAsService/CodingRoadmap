@@ -75,6 +75,24 @@
               "https://docs.github.com/"
             ]
           ]
+        },
+        {
+          "name": "The landscape",
+          "note": "Before choosing a stack, see what the pieces are and how they connect: 205 technologies, 765 recorded relationships, each with its source.",
+          "topics": [
+            [
+              "StackAtlas technology map",
+              "https://techstacks.shadw.app/map"
+            ],
+            [
+              "StackAtlas stack builder",
+              "https://techstacks.shadw.app/builder"
+            ],
+            [
+              "StackAtlas learning center",
+              "https://techstacks.shadw.app/learn"
+            ]
+          ]
         }
       ]
     },
