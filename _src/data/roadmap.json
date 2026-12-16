@@ -63,7 +63,12 @@
         {
           "name": "Algorithms and data structures",
           "note": "Arrays, lists, trees, graphs and hash maps, and how to sort, search and reason about cost.",
-          "topics": []
+          "topics": [
+            [
+              "Types of graph (GraphSite)",
+              "https://graphsite.shadw.app"
+            ]
+          ]
         },
         {
           "name": "Object-oriented programming",
