@@ -67,6 +67,10 @@
             [
               "Types of graph (GraphSite)",
               "https://graphsite.shadw.app"
+            ],
+            [
+              "Sorting, search, graph and number-theory labs (Algorithm Atlas)",
+              "https://algorithms.shadw.app/algorithms"
             ]
           ]
         },
@@ -400,6 +404,10 @@
             [
               "Single sign-on",
               ""
+            ],
+            [
+              "RSA and AES step by step, with toy labs (Algorithm Atlas)",
+              "https://algorithms.shadw.app/algorithms/cryptography"
             ]
           ]
         },
